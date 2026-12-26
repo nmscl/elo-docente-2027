@@ -2,6 +2,6 @@
 
 Aplicação do Elo Docente para o browser: https://nmscl.github.io/elo-docente-2027/
 
-Versão 2027.5.0, de teste.
+Versão 2027.6.0, de teste.
 
 © 2026 Nuno Lopes. Todos os direitos reservados.
